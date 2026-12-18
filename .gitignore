@@ -1,0 +1,37 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# 打包 / 生成产物
+build/
+dist/
+*.egg-info/
+
+# 本地工具链：MinGW64 编译器
+MinGW64/
+
+# 运行日志
+log/
+*.log
+
+# 编译中间产物与调试符号
+*.pdb
+*.exp
+*.lib
+*.obj
+*.o
+*.ilk
+
+# 编辑器 / 操作系统
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,14 @@
+sleep(500)
+while(4){
+sleep(1000)
+prinf(循环输出)
+}
+a = 示例文本
+system(pause)
+a = cinget(请输入姓名)
+if({a} == "张三"){
+prinf({a},欢迎使用)
+}else{
+prinf({a},欢迎体验)
+}
+system(pause)

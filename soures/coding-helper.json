@@ -1,0 +1,236 @@
+{
+    "coding_tips":
+    {
+        "prinf": {
+          "description": "打印输出文本或变量。",
+          "usage": "prinf(<text>) 或 prinf({<variable>})"
+        },
+        "cinget": {
+          "description": "将输入的内容存储进变量。",
+          "usage": "cinget(<prompt>, <variable>)"
+        },
+        "sleep": {
+          "description": "暂停执行操作指定的等待时间（秒）。",
+          "usage": "sleep(<seconds>)"
+        },
+        "time": {
+          "description": "获取当前时间并输出。",
+          "usage": "time()"
+        },
+        "while": {
+          "description": "循环执行代码块指定的次数。",
+          "usage": "while(<times>) { <code block> }"
+        },
+        "if": {
+          "description": "根据条件执行不同的代码块，支持else分支。",
+          "usage": "if(<condition>) { <code block if true> } else { <code block if false> }"
+        },
+        "function": {
+          "description": "定义一个自定义函数，可以指定函数名、参数和代码块。",
+          "usage": "function(<function name>, <parameters>, <code block>)"
+        },
+        "run": {
+          "description": "调用自定义函数，并传递参数。",
+          "usage": "run(<function name>, <arguments>)"
+        },
+        "fgstr": {
+          "description": "分割文本，返回分割后的数组。",
+          "usage": "fgstr(<text>, <delimiter>)"
+        },
+        "md5": {
+          "description": "对文本进行MD5处理，返回MD5哈希值。",
+          "usage": "md5(<text>)"
+        },
+        "get_sjs": {
+          "description": "生成一个指定整数范围内的随机数。",
+          "usage": "get_sjs(<min>, <max>)"
+        },
+        "find": {
+          "description": "查找文本中是否存在指定的子串，成功返回其索引，失败返回-1。",
+          "usage": "find(<text>, <substring>, <variable for index>)"
+        },
+        "get_see": {
+          "description": "替换文本中指定的部分，返回替换后的文本。",
+          "usage": "get_see(<text>, <substring to replace>, <replacement>, <variable for result>)"
+        },
+        "get_full": {
+          "description": "返回文本中某个字的数量。",
+          "usage": "get_full(<text>, <character>, <variable for count>)"
+        },
+        "get_num": {
+          "description": "返回文本的字数。",
+          "usage": "get_num(<text>, <variable for word count>)"
+        },
+        "list_high": {
+          "description": "对列表进行升序排序。",
+          "usage": "list_high(<list>)"
+        },
+        "list_low": {
+          "description": "对列表进行降序排序。",
+          "usage": "list_low(<list>)"
+        },
+        "list_rept": {
+          "description": "去除列表中的重复元素。",
+          "usage": "list_rept(<list>)"
+        },
+        "max": {
+          "description": "求列表中所有元素的和。",
+          "usage": "max(<list>)"
+        },
+        "file_del": {
+          "description": "删除指定路径的文件。",
+          "usage": "file_del(<path>)"
+        },
+        "file_add": {
+          "description": "新建一个指定路径的文件。",
+          "usage": "file_add(<path>)"
+        },
+        "file_write": {
+          "description": "将文本写入到指定路径的文件内。",
+          "usage": "file_write(<path||content>)"
+        },
+        "file_list": {
+          "description": "列举指定目录下的所有文件。",
+          "usage": "file_list(<directory path>)"
+        },
+        "file_size": {
+          "description": "获取指定文件的大小（KB）。",
+          "usage": "file_size(<path>, <variable for size>)"
+        },
+        "file_encrypt": {
+          "description": "对指定路径的文件进行加密。",
+          "usage": "file_encrypt(<path>)"
+        },
+        "file_destroy": {
+          "description": "对指定路径的文件进行解密。",
+          "usage": "file_destroy(<path>)"
+        },
+        "temp_add": {
+          "description": "创建一个临时文件并写入内容，返回临时文件路径。",
+          "usage": "temp_add(<content>)"
+        },
+        "web_getwy": {
+          "description": "获取微云笔记内容。",
+          "usage": "web_getwy(<link>, <variable for content>)"
+        },
+        "web_speed": {
+          "description": "返回网站的内容响应速度（秒）。",
+          "usage": "web_speed(<url>)"
+        },
+        "web_get": {
+          "description": "对网页发起GET请求，并返回响应内容。",
+          "usage": "web_get(<url>, <variable for response>)"
+        },
+        "web_fetch": {
+          "description": "对网页发起自定义请求，并返回响应内容（JSON）。",
+          "usage": "web_fetch(<url>, <request type>)"
+        },
+        "web_json_get": {
+          "description": "解析JSON数据，返回指定键的值。",
+          "usage": "web_json_get(<json variable>, <key>, <subkey>)"
+        },
+        "web_open": {
+          "description": "打开指定的网页URL。",
+          "usage": "web_open(<url>)"
+        },
+        "download": {
+          "description": "下载文件到指定的保存路径。",
+          "usage": "download(<path>, <download link>)"
+        },
+        "smtp_send": {
+          "description": "发送SMTP邮件。",
+          "usage": "smtp_send(<subject>, <content>, <sender name>, <sender email>, <authorization code>, <recipient email>)"
+        },
+        "sql_connect": {
+          "description": "连接到数据库。",
+          "usage": "sql_connect(<host>, <port>, <username>, <password>, <database>)"
+        },
+        "sql_select": {
+          "description": "查询数据库，查找值存在返回True，否则False。",
+          "usage": "sql_select(<table name>, <field name>, <value>)"
+        },
+        "sql_delin": {
+          "description": "干掉所有数据库连接，可能需要权限。",
+          "usage": "sql_delin()"
+        },
+        "sql_delall": {
+          "description": "删除所有数据库表，慎用。",
+          "usage": "sql_delall()"
+        },
+        "sql_tadd": {
+          "description": "新建一个数据库表。",
+          "usage": "sql_tadd(<table name>)"
+        },
+        "sql_tdel": {
+          "description": "删除一个数据库表。",
+          "usage": "sql_tdel(<table name>)"
+        },
+        "sql_add": {
+          "description": "向数据库表插入多个（单）数据。",
+          "usage": "sql_add(<table name>, [(<field name>, <value>), ...])"
+        },
+        "sql_del": {
+          "description": "从数据库表中删除单条数据。",
+          "usage": "sql_del(<table name>, <field name>, <value>)"
+        },
+        "sql_update": {
+          "description": "更新数据库表中的单条数据。",
+          "usage": "sql_update(<table name>, <field name>, <old value>, <new value>)"
+        },
+        "wd_go": {
+          "description": "初始化窗口。",
+          "usage": "wd_go()"
+        },
+        "wd_loop": {
+          "description": "循环窗口事件处理。",
+          "usage": "wd_loop()"
+        },
+        "wd_atbt": {
+          "description": "设置窗口的基础属性，如标题、大小、图标。",
+          "usage": "wd_atbt(<title>, <size>, <icon>)"
+        },
+        "wd_messagebox": {
+          "description": "弹出提示框，显示指定的标题和内容。",
+          "usage": "wd_messagebox(<title>, <content>)"},
+        "wd_place": {
+          "description": "在窗口中放置组件，指定组件类型、引用名、内容及位置尺寸。",
+          "usage": "wd_place(<component type>-<reference name>, <content>, <x>, <y>, <width>, <height>)"},
+        "wd_lost": {
+            "description": "隐藏窗口中的组件。",
+            "usage": "wd_lost(<reference name>)"},
+        "wd_gets": {
+          "description": "获取entry或text组件的内容。",
+          "usage": "wd_gets(<reference name>)"},
+        "wd_menu": {
+          "description": "创建窗口菜单，指定菜单名和子菜单项。",
+          "usage": "wd_menu(<menu name>, [<submenu name>, <function>])"},
+        "wd_destory": {
+          "description": "销毁窗口。",
+          "usage": "wd_destory()"},
+        "wd_bind": {
+          "description": "绑定窗口快捷键或单个组件事件。",
+          "usage": "wd_bind(<modifier key>, <key>, <function>, <reference name>)"},
+          "file_v2encrypt": {
+            "description": "args*file_path,fileoutpath,key,iv(key需为16位字符串)",
+            "usage": "file_encrypt_v2(<path>)"
+            },
+          "file_v2destroy": {
+              "description": "args*file_path,fileoutpath,key,iv(key需为16位字符串)",
+              "usage": "file_destroy_v2(<path>)"},
+          "<include ispc-y>":{
+              "description": "引入标准库",
+              "usage": "<include <file path>>"},
+          "<include coryp-file>":{
+                "description": "引入扩展文件库",
+                "usage": "<include <file path>>"},
+          "<include net-mail>":{
+                  "description": "引入邮件库",
+                  "usage": "<include <file path>>"},
+            "<include database>":{
+                    "description": "引入数据库扩展",
+                    "usage": "<include <file path>>"},
+              "<include gui-wd>":{
+                      "description": "引入GUI库",
+                      "usage": "<include <file path>>"}
+    }
+}
